@@ -1,0 +1,5 @@
+{
+  "name": "Co-Edit: Real-Time AI Document Editor",
+  "description": "A production-ready collaborative document editor featuring real-time synchronization, multi-user presence, and AI-powered document assistance using Gemini 3. Implements a robust document system with auto-save and dashboard management.",
+  "requestFramePermissions": []
+}
